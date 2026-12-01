@@ -339,6 +339,17 @@ const waPostCta = waLink(
     margin-bottom: 1.4rem;
   }
 
+  /* Imágenes insertadas en artículos Markdown locales */
+  .article-body :global(p > img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid var(--sky-line);
+    box-shadow: 0 8px 24px rgba(10, 30, 64, 0.08);
+    margin: 1.6rem 0 0.8rem;
+  }
+
   .article-body :global(strong) {
     color: var(--navy);
     font-weight: 700;

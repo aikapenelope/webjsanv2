@@ -7,6 +7,8 @@ readingTime: 7
 author: "Jhon Sanjuanelo"
 ---
 
+![Técnico trabajando sobre una transmisión automática desarmada en el banco de trabajo](/assets/blog/mitos-transmision/portada.jpg)
+
 Si tienes un carro automático, seguro has escuchado alguna de estas frases en un estacionamiento, en una venta de repuestos o hasta en otro taller: que el aceite de la caja dura para siempre, que si nunca se lo cambiaste es mejor ni mirarlo, que un aditivo «milagroso» resuelve el patinaje. Suenan lógicas. El problema es que una transmisión automática reparada cuesta muchas veces más que todo el mantenimiento que se le dejó de hacer.
 
 Yo dirijo Hidromáticos JSAN, un taller de cajas automáticas en Caracas, y te lo digo sin vueltas: la mayoría de las cajas que llegan al taller en grúa no murieron de viejas, murieron de un mito. Vamos uno por uno.
@@ -31,7 +33,9 @@ Ojo con el truco: cuando una marca dice «de por vida», muchas veces se refiere
 
 > El aceite de la caja es como la sangre del carro. Nadie diría que la sangre «es de por vida y no importa si se contamina». Si la sangre se ensucia, todo el cuerpo sufre. Con la caja pasa igual: el aceite sucio circula por cada rincón y va enfermando el sistema completo.
 
-**La prueba está en la varilla:** el aceite nuevo de transmisión es rojo y translúcido. El oscuro y casi negro es un aceite quemado y cargado de residuos: ya no lubrica ni protege, y huele a quemado. Así llega al taller más de un carro «que nunca le tocaron la caja».
+![Varilla de medición con aceite de transmisión: una parte oscura y quemada, y otra roja y limpia](/assets/blog/mitos-transmision/varilla-aceite.jpg)
+
+**La prueba está en la varilla:** el aceite nuevo de transmisión es rojo y translúcido (a la derecha). El oscuro y casi negro (a la izquierda) es un aceite quemado y cargado de residuos: ya no lubrica ni protege, y huele a quemado. Así llega al taller más de un carro «que nunca le tocaron la caja».
 
 ## Mito 02: «Si nunca se lo cambiaste, mejor no lo toques»
 
@@ -44,6 +48,8 @@ Lo correcto no es «no tocarla», es **diagnosticar primero**: revisar el estado
 **Piénsalo así:**
 
 > Es como decir: «Como nunca fuiste al médico, ya no vayas, porque te van a encontrar algo». Lo que te encuentren no lo causó el médico: ya estaba ahí. La revisión a tiempo es lo que permite tratarlo barato, antes de que sea una emergencia.
+
+![Cárter de transmisión abierto con los imanes cubiertos de viruta metálica](/assets/blog/mitos-transmision/carter-viruta.jpg)
 
 **Lo que revela un cárter al abrirlo:** esos «pelitos» negros sobre los imanes son viruta metálica, pedacitos de las piezas internas que se están desgastando. Un poquito de polvo fino puede ser normal; esa cantidad es una caja pidiendo ayuda. Por eso el servicio se hace con diagnóstico: el cárter no miente.
 
@@ -59,7 +65,9 @@ Lo correcto no es «no tocarla», es **diagnosticar primero**: revisar el estado
 
 > Un aditivo para una caja que patina es como tomarse un analgésico para un hueso roto. El dolor baja un rato y crees que te curaste, pero el hueso sigue roto y cada paso lo empeora. El analgésico tapa el síntoma; no repara nada.
 
-**Esto no lo limpia ningún aditivo:** dentro del cárter, el filtro viejo es oscuro y está tapado de residuos; el filtro nuevo, en cambio, está limpio. Cuando el filtro se tapa, la caja trabaja sin el flujo ni la presión de aceite que necesita, y empieza el patinaje. La solución es servicio y piezas, no un frasco.
+![Filtro de transmisión viejo y sucio dentro del cárter, junto a un filtro nuevo y limpio](/assets/blog/mitos-transmision/filtro-viejo-nuevo.jpg)
+
+**Esto no lo limpia ningún aditivo:** dentro del cárter, el filtro viejo, oscuro y tapado de residuos; a la derecha, el filtro nuevo, limpio. Cuando el filtro se tapa, la caja trabaja sin el flujo ni la presión de aceite que necesita, y empieza el patinaje. La solución es servicio y piezas, no un frasco.
 
 ## Mito 04: «Cualquier aceite sirve, total es aceite»
 
@@ -73,7 +81,9 @@ Con el aceite equivocado, la caja puede empezar a dar tirones, patinar o sobreca
 
 > Es como una transfusión de sangre con el tipo equivocado. La sangre es buena, es sangre de verdad… pero si no es tu tipo, en vez de salvarte te hace daño. Con el aceite pasa igual: tiene que ser el de tu caja, no «uno parecido».
 
-**El cerebro de la caja:** el cuerpo de válvulas con sus solenoides es la pieza que reparte el aceite a presión para hacer cada cambio. Trabaja con tolerancias mínimas y está calculado para un fluido específico. Con el aceite equivocado, este «cerebro» empieza a mandar mal… y el carro lo siente en cada cambio.
+![Cuerpo de válvulas de una transmisión automática con sus solenoides](/assets/blog/mitos-transmision/cuerpo-valvulas.jpg)
+
+**El cerebro de la caja:** esto es el cuerpo de válvulas con sus solenoides, la pieza que reparte el aceite a presión para hacer cada cambio. Trabaja con tolerancias mínimas y está calculado para un fluido específico. Con el aceite equivocado, este «cerebro» empieza a mandar mal… y el carro lo siente en cada cambio.
 
 ## Mito 05: «La caja no lleva mantenimiento, solo el motor»
 
@@ -86,6 +96,8 @@ La caja también tiene aceite, filtro, sellos y piezas que se desgastan. La dife
 **Piénsalo así:**
 
 > Cuidar solo el motor es como ir al gimnasio a entrenar brazos y nunca las piernas. El motor es la fuerza, pero la caja son las piernas que te llevan. Si las piernas fallan, la fuerza no te sirve de nada.
+
+![Técnico reconstruyendo una transmisión automática desarmada sobre el banco de trabajo](/assets/blog/mitos-transmision/caja-reconstruccion.jpg)
 
 **Esto es lo que cuesta descuidarla:** una caja abierta sobre el banco de trabajo, en plena reconstrucción. Llegar hasta aquí significa días sin carro y una factura grande. Todo eso se evita con el mantenimiento que este mito dice que no hace falta.
 
@@ -106,3 +118,5 @@ Si tu carro hace alguna de estas cosas, no es «normal» ni «se le quita solo»
 - **Demora al aplicar D o R.** Pones Drive o Retroceso y el carro tarda segundos en «agarrar». Clásico de baja presión o aceite degradado.
 - **Olor a quemado.** El aceite sobrecalentado huele a quemado. Es de las señales más serias: no sigas rodando así.
 - **Aceite oscuro o con partículas.** Si al revisar la varilla el aceite sale marrón o negro en vez de rojo, el servicio ya va tarde.
+
+*Nota: las fotos de este artículo son ejemplos de referencia para ilustrar cada caso. En próximas entregas iremos publicando fotos de trabajos reales de nuestro taller.*
