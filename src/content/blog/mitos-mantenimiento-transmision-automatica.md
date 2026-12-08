@@ -119,4 +119,47 @@ Si tu carro hace alguna de estas cosas, no es «normal» ni «se le quita solo»
 - **Olor a quemado.** El aceite sobrecalentado huele a quemado. Es de las señales más serias: no sigas rodando así.
 - **Aceite oscuro o con partículas.** Si al revisar la varilla el aceite sale marrón o negro en vez de rojo, el servicio ya va tarde.
 
+## Próximo capítulo · Queda en el aire…
+
+### ¿Y los carros nuevos? ¿También viven de un mito?
+
+Hoy desmontamos los mitos de la caja automática de siempre. Pero falta hablar de las transmisiones que ya están rodando —y de las que vienen— y ahí la historia se repite.
+
+Porque ahora todo el mundo habla de carros eléctricos, de híbridos, de cajas CVT y de cajas de doble embrague (dual clutch). Y con ellas llega la misma pregunta de este artículo, disfrazada de moderna:
+
+> «¿A eso también se le cambia el aceite… o ese sí es de por vida?»
+
+- **Eléctricos.** No tienen una caja como la de siempre, pero sí tienen transmisión y fluidos. ¿De verdad no se toca nunca?
+- **Híbridos.** Motor a gasolina y motor eléctrico trabajando juntos sobre la misma transmisión. ¿Quién manda en el mantenimiento?
+- **CVT.** Sin cambios como los conoces, con su propio fluido y su propio desgaste. Una de las que más sufre cuando se cree el mito.
+- **Doble embrague.** Rápida y deportiva, sí. Pero también delicada, con aceite y mantenimiento bien específicos.
+
+Y hay algo más que quiero dejarte pensando desde ya, porque es una conversación que casi nadie tiene antes de comprar el carro.
+
+Cuando compramos un vehículo preguntamos de todo… del motor: cuántos caballos, cuánto consume, si es 4 o 6 cilindros, si tiene turbo. Preguntamos por el motor, por la pantalla, por el sonido, por el color. Pero nunca preguntamos por la caja.
+
+### Las preguntas que nadie hace al comprar
+
+1. ¿Qué tipo de caja trae: automática convencional, CVT, doble embrague…?
+2. ¿Cada cuántos kilómetros se le hace el servicio?
+3. ¿Qué aceite lleva, se consigue aquí y cuánto cuesta mantenerla?
+
+Esas tres preguntas, hechas en el concesionario o antes de cerrar el trato por un usado, te pueden ahorrar una fortuna. Porque el motor te enamora el día de la compra, pero la caja es la que te va a acompañar —y a cobrarte— todos los años que vienen después.
+
+Todo eso lo desmontamos, tipo por tipo, en el próximo capítulo. Espérame.
+
+## ¿Tu caja está dando alguna de estas señales?
+
+En Hidromáticos JSAN revisamos tu transmisión con diagnóstico computarizado y te decimos con honestidad qué tiene y qué necesita: ni más, ni menos. Mantenerla a tiempo siempre sale más barato que repararla.
+
+- Diagnóstico computarizado
+- Garantía escrita de 6 meses
+- Especialistas en cajas automáticas
+
+[Escríbenos por WhatsApp](https://wa.me/584242320424)
+
+Hidromáticos JSAN · Urb. Monte Cristo, Caracas · WhatsApp 0424-2320424
+
+— Jhon Sanjuanelo, Hidromáticos JSAN. Especialistas en transmisiones automáticas: diagnóstico computarizado, reconstrucción completa y repuestos importados, con garantía escrita de 6 meses.
+
 *Nota: las fotos de este artículo son ejemplos de referencia para ilustrar cada caso. En próximas entregas iremos publicando fotos de trabajos reales de nuestro taller.*
